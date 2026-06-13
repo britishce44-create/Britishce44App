@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Britishce44\u003dOnline",
+  "description": "Interactive digital services and education dashboard for Britishce44, featuring an interactive PHP Migration and Conversion utility to port front-end assets directly into a functional PHP database-driven structure.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
